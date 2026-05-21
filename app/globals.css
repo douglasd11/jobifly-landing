@@ -22,5 +22,40 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: #d8ff5f;
+  color: #151515;
+}
+
+a {
+  text-underline-offset: 4px;
+}
+
+.hero-pattern {
+  background-image:
+    radial-gradient(circle at 18% 20%, rgba(255, 255, 255, 0.18) 0 1px, transparent 1px),
+    repeating-radial-gradient(circle at 50% 45%, transparent 0 28px, rgba(255, 255, 255, 0.35) 29px 30px);
+  background-size: 64px 64px, 760px 760px;
+}
+
+.landing2-rings {
+  background-image:
+    radial-gradient(circle at 18% 34%, rgba(141, 255, 104, 0.18), transparent 24%),
+    radial-gradient(circle at 82% 22%, rgba(141, 255, 104, 0.14), transparent 22%),
+    repeating-radial-gradient(circle at 50% 18%, transparent 0 64px, rgba(141, 255, 104, 0.08) 65px 66px);
+}
+
+.landing2-footer {
+  background-image:
+    radial-gradient(circle at 88% 8%, rgba(141, 255, 104, 0.28), transparent 22%),
+    linear-gradient(90deg, rgba(141, 255, 104, 0.2) 0 20%, transparent 20% 100%),
+    repeating-linear-gradient(0deg, rgba(141, 255, 104, 0.11) 0 72px, transparent 72px 154px);
+  background-size: auto, 520px 100%, 100% 100%;
 }
