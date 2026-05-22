@@ -38,6 +38,14 @@ a {
   text-underline-offset: 4px;
 }
 
+.font-teodor {
+  font-family: "Teodor", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+}
+
+.font-switzer {
+  font-family: "Switzer", var(--font-geist-sans), Inter, Arial, Helvetica, sans-serif;
+}
+
 .hero-pattern {
   background-image:
     radial-gradient(circle at 18% 20%, rgba(255, 255, 255, 0.18) 0 1px, transparent 1px),
@@ -58,4 +66,18 @@ a {
     linear-gradient(90deg, rgba(255, 255, 255, 0.18) 0 20%, transparent 20% 100%),
     repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.12) 0 72px, transparent 72px 154px);
   background-size: auto, 520px 100%, 100% 100%;
+}
+
+.jobifly-circle-bg {
+  background-image:
+    radial-gradient(circle at 18% 24%, rgba(255, 255, 255, 0.16), transparent 28%),
+    radial-gradient(circle at 84% 18%, rgba(255, 255, 255, 0.12), transparent 24%),
+    repeating-radial-gradient(circle at 50% 32%, transparent 0 52px, rgba(255, 255, 255, 0.1) 53px 54px);
+}
+
+.jobifly-dark-circle-bg {
+  background-image:
+    radial-gradient(circle at 18% 24%, rgba(255, 104, 27, 0.2), transparent 28%),
+    radial-gradient(circle at 86% 20%, rgba(255, 177, 43, 0.14), transparent 24%),
+    repeating-radial-gradient(circle at 50% 24%, transparent 0 58px, rgba(255, 255, 255, 0.05) 59px 60px);
 }
