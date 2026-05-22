@@ -14,27 +14,27 @@ const heroCards = [
   {
     label: "Operations",
     title: "Remote hiring support built for speed",
-    tone: "from-[#0c5f4d] to-[#21c76f]",
+    tone: "from-[#ff681b] to-[#ff9a43]",
   },
   {
     label: "Customer Care",
     title: "Bilingual teams ready to scale",
-    tone: "from-[#13483f] to-[#d7ff75]",
+    tone: "from-[#f75d10] to-[#ffd4b4]",
   },
   {
     label: "Payroll",
     title: "Hiring, onboarding and compliance",
-    tone: "from-[#082f29] to-[#43d47a]",
+    tone: "from-[#5a514d] to-[#ff681b]",
   },
   {
     label: "Talent",
     title: "Vetted LATAM professionals",
-    tone: "from-[#c7ffd8] to-[#03624f]",
+    tone: "from-[#fff1e9] to-[#ff8b3d]",
   },
   {
     label: "Case Study",
     title: "We needed talent that could move fast with our team.",
-    tone: "from-[#f3fff7] to-[#d7ffe4]",
+    tone: "from-[#ffffff] to-[#fff1e9]",
     light: true,
   },
 ];
@@ -92,11 +92,11 @@ const posts = [
   },
   {
     title: "Building a faster shortlist without lowering your hiring bar",
-    color: "bg-[#bdf0d6]",
+    color: "bg-[#ffd4b4]",
   },
   {
     title: "How payroll and onboarding affect the first 90 days",
-    color: "bg-[#9ddbd0]",
+    color: "bg-[#ffb37a]",
   },
 ];
 
@@ -109,17 +109,17 @@ const resources = [
 
 export default function Landing2() {
   return (
-    <main className="min-h-screen bg-[#062d26] text-[#153b34]">
-      <section className="relative overflow-hidden bg-[#06372f] px-4 pb-12 pt-5 text-white sm:px-8">
+    <main className="min-h-screen bg-[#f7f3ec] text-[#4a4a4a]">
+      <section className="relative overflow-hidden bg-[#ff681b] px-4 pb-12 pt-5 text-white sm:px-8">
         <div className="absolute inset-0 landing2-rings opacity-50" aria-hidden="true" />
         <header className="relative z-10 mx-auto flex max-w-7xl items-center justify-between text-sm">
           <a href="/landing2" className="flex items-center gap-2 font-black tracking-tight">
-            <span className="grid size-5 place-items-center rounded-full bg-[#7dff55] text-[11px] text-[#06372f]">J</span>
+            <span className="grid size-5 place-items-center rounded-full bg-white text-[11px] text-[#ff681b]">J</span>
             <span>JOBIFLY</span>
           </a>
           <nav className="hidden items-center gap-8 text-white/78 lg:flex">
             {navItems.map((item) => (
-              <a key={item} href="#solutions" className="transition hover:text-[#8dff68]">
+              <a key={item} href="#solutions" className="transition hover:text-white">
                 {item}
               </a>
             ))}
@@ -130,7 +130,7 @@ export default function Landing2() {
             </a>
             <a
               href="#contact"
-              className="rounded-full bg-[#8dff68] px-5 py-2 font-black text-[#06372f] transition hover:bg-white"
+              className="rounded-full bg-white px-5 py-2 font-black text-[#ff681b] transition hover:bg-[#fff1e9]"
             >
               Get Started
             </a>
@@ -138,10 +138,10 @@ export default function Landing2() {
         </header>
 
         <div className="relative z-10 mx-auto max-w-6xl pb-10 pt-24 text-center">
-          <p className="text-xs font-black uppercase tracking-[0.28em] text-[#8dff68]">
+          <p className="text-xs font-black uppercase tracking-[0.28em] text-white/85">
             Code / Benefits / Risk
           </p>
-          <h1 className="mx-auto mt-5 max-w-4xl text-4xl font-medium leading-[1.06] tracking-tight text-[#8dff68] sm:text-6xl">
+          <h1 className="mx-auto mt-5 max-w-4xl text-4xl font-medium leading-[1.06] tracking-tight text-white sm:text-6xl">
             There&apos;s a reason growing companies trust Jobifly with their people strategy
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-white/75">
@@ -154,7 +154,7 @@ export default function Landing2() {
             <article
               key={card.label}
               className={`min-h-[260px] overflow-hidden rounded-[10px] bg-gradient-to-br ${card.tone} p-5 shadow-[0_24px_50px_rgba(0,0,0,0.25)] ${
-                card.light ? "text-[#06372f]" : "text-white"
+                card.light ? "text-[#4a4a4a]" : "text-white"
               }`}
             >
               <p className="text-xs font-black uppercase tracking-[0.16em] opacity-80">{card.label}</p>
@@ -163,7 +163,7 @@ export default function Landing2() {
           ))}
         </div>
 
-        <p className="relative z-10 mt-7 text-center text-xs font-semibold text-[#8dff68]">
+        <p className="relative z-10 mt-7 text-center text-xs font-semibold text-white/90">
           Jobifly is proud to partner with ambitious teams across industries
         </p>
 
@@ -171,22 +171,22 @@ export default function Landing2() {
           {metrics.map(([value, label]) => (
             <div key={label} className="px-5 py-4">
               <p className="text-4xl font-medium text-white">{value}</p>
-              <p className="mt-2 text-xs font-black uppercase tracking-[0.14em] text-[#8dff68]">{label}</p>
+              <p className="mt-2 text-xs font-black uppercase tracking-[0.14em] text-[#ffd4b4]">{label}</p>
             </div>
           ))}
         </div>
       </section>
 
-      <section className="-mt-1 rounded-t-[34px] bg-gradient-to-b from-white to-[#edf8ee] px-5 py-24 sm:px-8">
+      <section className="-mt-1 rounded-t-[34px] bg-gradient-to-b from-white to-[#fff7f1] px-5 py-24 sm:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-4xl font-medium leading-tight tracking-tight text-[#153b34]">
+            <h2 className="text-4xl font-medium leading-tight tracking-tight text-[#4a4a4a]">
               One team leveraging one integrated platform
             </h2>
-            <p className="mt-5 text-sm leading-7 text-[#59736c]">
+            <p className="mt-5 text-sm leading-7 text-[#6b6b6b]">
               Jobifly stands apart from traditional partners because you get one team of advisors, recruiters and service specialists aligned to your business goals.
             </p>
-            <a href="#solutions" className="mt-5 inline-flex text-sm font-black text-[#04765d]">
+            <a href="#solutions" className="mt-5 inline-flex text-sm font-black text-[#ff681b]">
               Why Jobifly -&gt;
             </a>
           </div>
@@ -195,28 +195,28 @@ export default function Landing2() {
             <div className="grid gap-10">
               {platformPoints.slice(0, 2).map((point) => (
                 <article key={point.title}>
-                  <h3 className="font-black text-[#153b34]">{point.title}</h3>
-                  <p className="mt-2 text-sm leading-6 text-[#59736c]">{point.body}</p>
+                  <h3 className="font-black text-[#4a4a4a]">{point.title}</h3>
+                  <p className="mt-2 text-sm leading-6 text-[#6b6b6b]">{point.body}</p>
                 </article>
               ))}
             </div>
 
-            <div className="rounded-[14px] bg-white p-5 shadow-[0_35px_90px_rgba(0,70,54,0.12)]">
+            <div className="rounded-[14px] bg-white p-5 shadow-[0_35px_90px_rgba(255,104,27,0.14)]">
               <div className="grid gap-4 md:grid-cols-[0.8fr_1.2fr]">
-                <div className="rounded-[10px] bg-[#f3faf5] p-5">
-                  <p className="text-xs font-black uppercase tracking-[0.18em] text-[#6d887e]">Hiring spend</p>
-                  <p className="mt-5 text-4xl font-medium text-[#153b34]">$86.4M</p>
-                  <p className="mt-2 text-sm text-[#6d887e]">managed pipeline</p>
+                <div className="rounded-[10px] bg-[#fff1e9] p-5">
+                  <p className="text-xs font-black uppercase tracking-[0.18em] text-[#8c6a5a]">Hiring spend</p>
+                  <p className="mt-5 text-4xl font-medium text-[#4a4a4a]">$86.4M</p>
+                  <p className="mt-2 text-sm text-[#8c6a5a]">managed pipeline</p>
                   <div className="mt-8 grid gap-3">
                     {["452 active candidates", "6.2% cost improvement", "1.08 fit score"].map((item) => (
-                      <div key={item} className="rounded-[8px] bg-white px-4 py-3 text-sm font-semibold text-[#315a51]">
+                      <div key={item} className="rounded-[8px] bg-white px-4 py-3 text-sm font-semibold text-[#5a514d]">
                         {item}
                       </div>
                     ))}
                   </div>
                 </div>
-                <div className="relative overflow-hidden rounded-[10px] bg-[#e7fae8] p-5">
-                  <div className="absolute right-[-20%] top-8 size-56 rounded-full bg-[#8dff68]" />
+                <div className="relative overflow-hidden rounded-[10px] bg-[#fff1e9] p-5">
+                  <div className="absolute right-[-20%] top-8 size-56 rounded-full bg-[#ff681b]" />
                   <Image
                     src="/jobifly/about-team.jpg"
                     alt="Jobifly team platform preview"
@@ -231,8 +231,8 @@ export default function Landing2() {
             <div className="grid gap-10">
               {platformPoints.slice(2).map((point) => (
                 <article key={point.title}>
-                  <h3 className="font-black text-[#153b34]">{point.title}</h3>
-                  <p className="mt-2 text-sm leading-6 text-[#59736c]">{point.body}</p>
+                  <h3 className="font-black text-[#4a4a4a]">{point.title}</h3>
+                  <p className="mt-2 text-sm leading-6 text-[#6b6b6b]">{point.body}</p>
                 </article>
               ))}
             </div>
@@ -240,13 +240,13 @@ export default function Landing2() {
         </div>
       </section>
 
-      <section id="solutions" className="bg-[#edf8ee] px-5 pb-24 sm:px-8">
+      <section id="solutions" className="bg-[#fff7f1] px-5 pb-24 sm:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="grid gap-8 lg:grid-cols-2 lg:items-end">
-            <h2 className="max-w-xl text-4xl font-medium leading-tight tracking-tight text-[#153b34]">
+            <h2 className="max-w-xl text-4xl font-medium leading-tight tracking-tight text-[#4a4a4a]">
               People solutions for any size company, in any situation
             </h2>
-            <p className="max-w-xl text-sm leading-7 text-[#59736c]">
+            <p className="max-w-xl text-sm leading-7 text-[#6b6b6b]">
               We spent years guiding clients through every stage of growth and complexity. Our approach covers around the lifecycle of investor-backed companies and leaves room for wherever you are in your journey.
             </p>
           </div>
@@ -255,16 +255,16 @@ export default function Landing2() {
             {solutions.map((solution) => (
               <article
                 key={solution.title}
-                className={`min-h-[290px] rounded-[8px] border border-[#dbe8df] p-6 shadow-[0_18px_55px_rgba(0,70,54,0.08)] ${
-                  solution.featured ? "bg-[#50bbc0] text-white" : "bg-white text-[#153b34]"
+                className={`min-h-[290px] rounded-[8px] border border-[#f1dfd5] p-6 shadow-[0_18px_55px_rgba(255,104,27,0.1)] ${
+                  solution.featured ? "bg-[#ff681b] text-white" : "bg-white text-[#4a4a4a]"
                 }`}
               >
                 <h3 className="text-xl font-medium">{solution.title}</h3>
-                <p className={`mt-4 text-sm leading-7 ${solution.featured ? "text-white/84" : "text-[#637a72]"}`}>
+                <p className={`mt-4 text-sm leading-7 ${solution.featured ? "text-white/84" : "text-[#6b6b6b]"}`}>
                   {solution.body}
                 </p>
                 <div className="mt-14 flex items-center justify-between">
-                  <span className={`grid size-9 place-items-center rounded-full ${solution.featured ? "bg-white text-[#04765d]" : "bg-[#04765d] text-white"}`}>
+                  <span className={`grid size-9 place-items-center rounded-full ${solution.featured ? "bg-white text-[#ff681b]" : "bg-[#ff681b] text-white"}`}>
                     -&gt;
                   </span>
                   <span className="size-24 rounded-full border border-current opacity-25" />
@@ -275,7 +275,7 @@ export default function Landing2() {
         </div>
       </section>
 
-      <section className="rounded-t-[28px] bg-[#06372f] px-5 py-24 text-white sm:px-8">
+      <section className="rounded-t-[28px] bg-[#ff681b] px-5 py-24 text-white sm:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="text-4xl font-medium leading-tight tracking-tight">
@@ -284,13 +284,13 @@ export default function Landing2() {
             <p className="mt-5 text-sm leading-7 text-white/72">
               Optimizing people operations, streamlining benefits administration, and elevating the employee experience are all part of the way Jobifly helps teams achieve their goals.
             </p>
-            <a href="#resources" className="mt-6 inline-flex text-sm font-black text-[#8dff68]">
+            <a href="#resources" className="mt-6 inline-flex text-sm font-black text-white">
               View all client stories -&gt;
             </a>
           </div>
 
-          <div className="mx-auto mt-14 max-w-4xl rounded-[12px] bg-[#0a4d42] p-3 shadow-[0_35px_95px_rgba(0,0,0,0.25)]">
-            <div className="grid overflow-hidden rounded-[10px] bg-[#102f2a] md:grid-cols-[1fr_1fr]">
+          <div className="mx-auto mt-14 max-w-4xl rounded-[12px] bg-white/20 p-3 shadow-[0_35px_95px_rgba(139,50,0,0.25)]">
+            <div className="grid overflow-hidden rounded-[10px] bg-[#4a4a4a] md:grid-cols-[1fr_1fr]">
               <div className="p-10">
                 <p className="text-sm font-black uppercase tracking-[0.2em] text-white/72">Nirvana</p>
                 <blockquote className="mt-12 text-3xl font-medium leading-tight">
@@ -314,8 +314,8 @@ export default function Landing2() {
       <section id="resources" className="rounded-t-[28px] bg-white px-5 py-24 sm:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="text-center">
-            <h2 className="text-4xl font-medium tracking-tight text-[#153b34]">Latest Insights & Resources</h2>
-            <p className="mt-4 text-sm text-[#59736c]">View our recent thought leadership, industry insights, news, and content.</p>
+            <h2 className="text-4xl font-medium tracking-tight text-[#4a4a4a]">Latest Insights & Resources</h2>
+            <p className="mt-4 text-sm text-[#6b6b6b]">View our recent thought leadership, industry insights, news, and content.</p>
           </div>
 
           <div className="mt-14 grid gap-6 md:grid-cols-3">
@@ -323,8 +323,8 @@ export default function Landing2() {
               <article key={post.title} className="overflow-hidden rounded-[8px] border border-black/10 bg-white shadow-[0_18px_55px_rgba(0,0,0,0.08)]">
                 <div className={`h-44 ${post.color}`} />
                 <div className="p-6">
-                  <h3 className="text-lg font-black leading-snug text-[#153b34]">{post.title}</h3>
-                  <a href="#contact" className="mt-6 inline-flex text-sm font-black text-[#04765d]">
+                  <h3 className="text-lg font-black leading-snug text-[#4a4a4a]">{post.title}</h3>
+                  <a href="#contact" className="mt-6 inline-flex text-sm font-black text-[#ff681b]">
                     Read article -&gt;
                   </a>
                 </div>
@@ -334,24 +334,24 @@ export default function Landing2() {
 
           <div className="mt-16 grid gap-4 md:grid-cols-4">
             {resources.map(([type, title]) => (
-              <article key={title} className="rounded-[8px] bg-[#e8fbda] p-5">
-                <p className="text-xs font-black uppercase tracking-[0.16em] text-[#04765d]">{type}</p>
-                <h3 className="mt-3 text-base font-black leading-snug text-[#153b34]">{title}</h3>
+              <article key={title} className="rounded-[8px] bg-[#fff1e9] p-5">
+                <p className="text-xs font-black uppercase tracking-[0.16em] text-[#ff681b]">{type}</p>
+                <h3 className="mt-3 text-base font-black leading-snug text-[#4a4a4a]">{title}</h3>
               </article>
             ))}
           </div>
         </div>
       </section>
 
-      <footer id="contact" className="relative overflow-hidden bg-[#06372f] px-5 pb-12 pt-24 text-white sm:px-8">
+      <footer id="contact" className="relative overflow-hidden bg-[#ff681b] px-5 pb-12 pt-24 text-white sm:px-8">
         <div className="absolute inset-0 landing2-footer opacity-75" aria-hidden="true" />
         <div className="relative mx-auto max-w-7xl">
           <div className="mx-auto max-w-xl text-center">
-            <h2 className="text-4xl font-medium leading-tight text-[#8dff68]">
+            <h2 className="text-4xl font-medium leading-tight text-white">
               Let&apos;s get more out of your investment in people
             </h2>
             <p className="mt-4 text-sm text-white/72">Jobifly is the one partner to optimize all your moving parts.</p>
-            <Link href="/" className="mt-6 inline-flex rounded-full border border-white/30 px-5 py-2 text-sm font-black hover:bg-white hover:text-[#06372f]">
+            <Link href="/" className="mt-6 inline-flex rounded-full border border-white/50 px-5 py-2 text-sm font-black hover:bg-white hover:text-[#ff681b]">
               Back to homepage
             </Link>
           </div>
